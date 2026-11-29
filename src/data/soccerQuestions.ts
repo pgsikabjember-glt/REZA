@@ -1,0 +1,268 @@
+import { DifficultyLevel, SoccerQuestion } from '../types/game';
+
+export const SOCCER_QUESTIONS: SoccerQuestion[] = [
+  // ======================== MUDAH (Pertanyaan Dasar) ========================
+  {
+    id: 'm1',
+    level: 'mudah',
+    question: 'Berapa jumlah pemain dalam sepak bola?',
+    options: ['9 pemain', '11 pemain', '7 pemain'],
+    correctIndex: 1,
+    explanation: 'Setiap tim sepak bola terdiri dari 11 pemain di lapangan termasuk 1 penjaga gawang.',
+  },
+  {
+    id: 'm2',
+    level: 'mudah',
+    question: 'Berapa lama durasi normal pertandingan sepak bola?',
+    options: ['2 x 45 menit', '2 x 30 menit', '2 x 60 menit'],
+    correctIndex: 0,
+    explanation: 'Pertandingan sepak bola resmi berlangsung selama 2 babak, masing-masing 45 menit.',
+  },
+  {
+    id: 'm3',
+    level: 'mudah',
+    question: 'Bagian tubuh manakah yang tidak boleh menyentuh bola bagi pemain selain kiper?',
+    options: ['Kepala', 'Tangan', 'Dada'],
+    correctIndex: 1,
+    explanation: 'Hanya penjaga gawang di area penalti yang boleh menangkap bola menggunakan tangan.',
+  },
+  {
+    id: 'm4',
+    level: 'mudah',
+    question: 'Apa nama induk organisasi sepak bola dunia?',
+    options: ['FIFA', 'FIBA', 'BWF'],
+    correctIndex: 0,
+    explanation: 'FIFA (Fédération Internationale de Football Association) adalah induk organisasi sepak bola dunia.',
+  },
+  {
+    id: 'm5',
+    level: 'mudah',
+    question: 'Pemain yang bertugas menjaga gawang agar tidak kemasukan bola disebut?',
+    options: ['Striker', 'Kiper', 'Bek'],
+    correctIndex: 1,
+    explanation: 'Kiper atau penjaga gawang bertugas menjaga gawang dari tembakan lawan.',
+  },
+  {
+    id: 'm6',
+    level: 'mudah',
+    question: 'Bentuk lapangan permainan sepak bola adalah?',
+    options: ['Segitiga', 'Persegi panjang', 'Lingkaran'],
+    correctIndex: 1,
+    explanation: 'Lapangan sepak bola berbentuk persegi panjang dengan garis batas yang jelas.',
+  },
+  {
+    id: 'm7',
+    level: 'mudah',
+    question: 'Apa tujuan utama dalam permainan sepak bola?',
+    options: ['Memasukkan bola ke gawang lawan', 'Menjatuhkan pemain lawan', 'Melempar bola sejauh mungkin'],
+    correctIndex: 0,
+    explanation: 'Tim pemenang adalah tim yang mencetak gol lebih banyak ke gawang lawan.',
+  },
+  {
+    id: 'm8',
+    level: 'mudah',
+    question: 'Siapa yang memimpin dan mengatur jalannya pertandingan sepak bola di lapangan?',
+    options: ['Pelatih', 'Wasit', 'Kapten tim'],
+    correctIndex: 1,
+    explanation: 'Wasit memimpin pertandingan dan menegakkan peraturan di lapangan.',
+  },
+  {
+    id: 'm9',
+    level: 'mudah',
+    question: 'Apa nama induk organisasi sepak bola di Indonesia?',
+    options: ['PBSI', 'PSSI', 'PERBASI'],
+    correctIndex: 1,
+    explanation: 'PSSI (Persatuan Sepak Bola Seluruh Indonesia) adalah induk organisasi sepak bola nasional.',
+  },
+  {
+    id: 'm10',
+    level: 'mudah',
+    question: 'Tendangan yang dilakukan untuk memulai pertandingan pada awal babak disebut?',
+    options: ['Kick-off', 'Corner kick', 'Goal kick'],
+    correctIndex: 0,
+    explanation: 'Kick-off dilakukan dari titik tengah lapangan untuk memulai babak atau setelah tercipta gol.',
+  },
+
+  // ======================== SEDANG (Pertanyaan Menengah) ========================
+  {
+    id: 's1',
+    level: 'sedang',
+    question: 'Teknik dasar membawa bola sambil berlari melewati lawan disebut?',
+    options: ['Shooting', 'Dribbling', 'Heading'],
+    correctIndex: 1,
+    explanation: 'Dribbling adalah teknik menggiring bola menggunakan kaki saat bergerak atau berlari.',
+  },
+  {
+    id: 's2',
+    level: 'sedang',
+    question: 'Bagian kaki manakah yang paling tepat untuk melakukan operan jarak pendek yang akurat?',
+    options: ['Kaki bagian dalam', 'Tumit kaki', 'Ujung jari kaki'],
+    correctIndex: 0,
+    explanation: 'Kaki bagian dalam memiliki bidang sentuh lebar sehingga operan jarak pendek sangat akurat.',
+  },
+  {
+    id: 's3',
+    level: 'sedang',
+    question: 'Jika bola keluar melewati garis samping lapangan, permainan dilanjutkan dengan?',
+    options: ['Tendangan sudut', 'Lemparan ke dalam (Throw-in)', 'Tendangan gawang'],
+    correctIndex: 1,
+    explanation: 'Lemparan ke dalam dilakukan menggunakan kedua tangan dari belakang kepala saat bola keluar garis samping.',
+  },
+  {
+    id: 's4',
+    level: 'sedang',
+    question: 'Berapa jarak titik tendangan penalti dari garis gawang?',
+    options: ['9 meter', '11 meter', '16,5 meter'],
+    correctIndex: 1,
+    explanation: 'Titik putih penalti berjarak tepat 11 meter (12 yard) dari garis gawang.',
+  },
+  {
+    id: 's5',
+    level: 'sedang',
+    question: 'Kartu apa yang diberikan wasit jika pemain melakukan pelanggaran berat atau dua kali kartu kuning?',
+    options: ['Kartu biru', 'Kartu merah', 'Kartu hijau'],
+    correctIndex: 1,
+    explanation: 'Kartu merah mengharuskan pemain meninggalkan lapangan dan tidak dapat digantikan.',
+  },
+  {
+    id: 's6',
+    level: 'sedang',
+    question: 'Teknik menghentikan laju bola yang datang agar mudah dikuasai disebut?',
+    options: ['Passing', 'Controlling / Stopping', 'Tackling'],
+    correctIndex: 1,
+    explanation: 'Controlling (menghentikan bola) bertujuan menguasai bola yang dioper oleh teman setim.',
+  },
+  {
+    id: 's7',
+    level: 'sedang',
+    question: 'Bagian kepala manakah yang paling baik digunakan untuk menyundul bola (heading)?',
+    options: ['Dahi / kening', 'Ubun-ubun', 'Kepala bagian belakang'],
+    correctIndex: 0,
+    explanation: 'Dahi adalah bagian kepala terkuat dan paling mudah diarahkan saat melakukan heading.',
+  },
+  {
+    id: 's8',
+    level: 'sedang',
+    question: 'Tendangan bebas yang langsung diarahkan ke gawang dan menghasilkan gol yang sah disebut?',
+    options: ['Direct free kick', 'Indirect free kick', 'Drop ball'],
+    correctIndex: 0,
+    explanation: 'Direct free kick (tendangan bebas langsung) dapat mencetak gol tanpa menyentuh pemain lain.',
+  },
+  {
+    id: 's9',
+    level: 'sedang',
+    question: 'Untuk menghasilkan tendangan keras dan lurus (shooting), bagian kaki yang digunakan adalah?',
+    options: ['Punggung kaki (kura-kura kaki)', 'Telapak kaki', 'Mata kaki'],
+    correctIndex: 0,
+    explanation: 'Punggung kaki memberikan kekuatan dorongan maksimal untuk tembakan keras ke gawang.',
+  },
+  {
+    id: 's10',
+    level: 'sedang',
+    question: 'Jika pemain bertahan menyentuh bola hingga keluar garis gawang sendiri, maka terjadi?',
+    options: ['Tendangan gawang', 'Tendangan sudut (Corner kick)', 'Lemparan ke dalam'],
+    correctIndex: 1,
+    explanation: 'Tim penyerang mendapatkan tendangan sudut dari pojok lapangan terdekat.',
+  },
+
+  // ======================== SULIT (Pertanyaan Tantangan) ========================
+  {
+    id: 'h1',
+    level: 'sulit',
+    question: 'Berapa ukuran tinggi dan lebar gawang sepak bola standar FIFA?',
+    options: ['Tinggi 2,44 m & Lebar 7,32 m', 'Tinggi 2,10 m & Lebar 6,50 m', 'Tinggi 2,75 m & Lebar 8,00 m'],
+    correctIndex: 0,
+    explanation: 'Standar resmi FIFA menetapkan tinggi gawang 2,44 meter dan lebar antar tiang 7,32 meter.',
+  },
+  {
+    id: 'h2',
+    level: 'sulit',
+    question: 'Berapa keliling bola sepak standar ukuran 5 menurut peraturan FIFA?',
+    options: ['58 - 60 cm', '68 - 70 cm', '74 - 78 cm'],
+    correctIndex: 1,
+    explanation: 'Bola ukuran 5 untuk pertandingan resmi memiliki keliling antara 68 cm hingga 70 cm.',
+  },
+  {
+    id: 'h3',
+    level: 'sulit',
+    question: 'Kapan seorang pemain TIDAK dinyatakan berada dalam posisi offside?',
+    options: [
+      'Saat berada di area pertahanan sendiri atau menerima lemparan ke dalam',
+      'Saat berdiri di depan kiper dan menerima umpan terobosan',
+      'Saat berada lebih dekat ke gawang lawan dari bek terakhir saat umpan bebas',
+    ],
+    correctIndex: 0,
+    explanation: 'Tidak ada offside pada lemparan ke dalam (throw-in), tendangan sudut, tendangan gawang, atau di area sendiri.',
+  },
+  {
+    id: 'h4',
+    level: 'sulit',
+    question: 'Berapa waktu istirahat maksimal antara babak pertama dan babak kedua?',
+    options: ['10 menit', '15 menit', '20 menit'],
+    correctIndex: 1,
+    explanation: 'Sesuai Laws of the Game FIFA, waktu jeda turun minum tidak boleh lebih dari 15 menit.',
+  },
+  {
+    id: 'h5',
+    level: 'sulit',
+    question: 'Pada pertandingan sistem gugur yang berakhir seri, babak perpanjangan waktu (extra time) berlangsung selama?',
+    options: ['2 x 10 menit', '2 x 15 menit', '1 x 20 menit'],
+    correctIndex: 1,
+    explanation: 'Babak tambahan waktu resmi berlangsung selama 2 x 15 menit sebelum adu penalti jika masih imbang.',
+  },
+  {
+    id: 'h6',
+    level: 'sulit',
+    question: 'Dalam formasi 4-3-3, berapakah jumlah pemain yang berperan sebagai gelandang?',
+    options: ['4 pemain', '3 pemain', '2 pemain'],
+    correctIndex: 1,
+    explanation: 'Angka pada formasi 4-3-3 menunjukkan 4 bek, 3 gelandang, dan 3 penyerang.',
+  },
+  {
+    id: 'h7',
+    level: 'sulit',
+    question: 'Berapa jarak minimal pagar betis pemain lawan saat terjadi tendangan bebas?',
+    options: ['7,15 meter', '9,15 meter', '11 meter'],
+    correctIndex: 1,
+    explanation: 'Pemain lawan harus berada minimal 9,15 meter (10 yard) dari bola hingga bola ditendang.',
+  },
+  {
+    id: 'h8',
+    level: 'sulit',
+    question: 'Apa syarat sah posisi kaki pelempar saat melakukan lemparan ke dalam (throw-in)?',
+    options: [
+      'Salah satu kaki diangkat ke udara',
+      'Kedua kaki menyentuh tanah di luar atau tepat di atas garis samping',
+      'Berlari masuk melewati garis samping lapangan',
+    ],
+    correctIndex: 1,
+    explanation: 'Saat melepas bola, kedua kaki pelempar harus tetap menyentuh tanah di belakang atau tepat pada garis.',
+  },
+  {
+    id: 'h9',
+    level: 'sulit',
+    question: 'Apa hukuman jika kiper memegang bola dengan tangan setelah menerima umpan kaki sengaja dari teman setim?',
+    options: ['Tendangan penalti', 'Tendangan bebas tidak langsung (Indirect free kick)', 'Lemparan ke dalam'],
+    correctIndex: 1,
+    explanation: 'Pelanggaran back-pass oleh kiper dihukum dengan tendangan bebas tidak langsung di dalam kotak penalti.',
+  },
+  {
+    id: 'h10',
+    level: 'sulit',
+    question: 'Jari-jari lingkaran tengah (center circle) pada lapangan sepak bola standar berukuran?',
+    options: ['9,15 meter', '7,32 meter', '11,00 meter'],
+    correctIndex: 0,
+    explanation: 'Lingkaran tengah berjari-jari 9,15 meter untuk menjaga jarak pemain lawan saat kick-off.',
+  },
+];
+
+export function getQuestionsByLevel(level: DifficultyLevel): SoccerQuestion[] {
+  const pool = SOCCER_QUESTIONS.filter((q) => q.level === level);
+  // Keep the signature storyboard question first when Mudah is selected, shuffle the rest
+  if (level === 'mudah' && pool.length > 1) {
+    const [first, ...rest] = pool;
+    const shuffled = [...rest].sort(() => Math.random() - 0.5);
+    return [first, ...shuffled];
+  }
+  return [...pool].sort(() => Math.random() - 0.5);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Pencuri Dikejar Polisi - Game Edukasi Sepak Bola",
+  "description": "Game edukasi interaktif 3D bertema Aktivitas Permainan Sepak Bola dengan karakter pencuri 3D dan polisi 3D sesuai alur storyboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
